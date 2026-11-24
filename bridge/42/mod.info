@@ -1,0 +1,8 @@
+name=PZ Dev Bridge
+id=PZDevBridge
+author=Mr Vi
+description=Local development bridge: hot-reloads Lua of mods being edited, driven by a command file. Disabled during normal play.
+poster=poster.png
+icon=icon.png
+modversion=0.1.0
+versionMin=42.20
